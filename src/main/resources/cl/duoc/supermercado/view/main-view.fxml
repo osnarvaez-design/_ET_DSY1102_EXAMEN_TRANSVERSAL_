@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.supermercado.controller.MainController"
+      styleClass="raiz" spacing="12" prefWidth="900" prefHeight="560" style="-fx-padding: 16;">
+
+    <Label text="Supermercado MercaFácil — Gestión de productos" styleClass="titulo"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Buscar:"/>
+        <TextField fx:id="txtBuscar" promptText="Código, RUT o razón social del proveedor..." HBox.hgrow="ALWAYS"/>
+    </HBox>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo" text="Código" prefWidth="80"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="170"/>
+            <TableColumn fx:id="colProveedor" text="Proveedor" prefWidth="210"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="95"/>
+            <TableColumn fx:id="colValor" text="Precio final" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="8">
+        <Button text="Nuevo" onAction="#onNuevo" styleClass="boton-principal"/>
+        <Button text="Editar" onAction="#onEditar"/>
+        <Button text="Eliminar" onAction="#onEliminar"/>
+    </HBox>
+
+    <Label fx:id="lblMensaje" styleClass="mensaje" maxWidth="Infinity" wrapText="true"/>
+</VBox>

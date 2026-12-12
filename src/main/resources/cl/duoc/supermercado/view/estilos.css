@@ -1,0 +1,36 @@
+.raiz {
+    -fx-background-color: #f4f8f2;
+    -fx-font-size: 13px;
+}
+
+.titulo {
+    -fx-font-size: 18px;
+}
+
+.titulo, .subtitulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e6b30;
+}
+
+.boton-principal {
+    -fx-background-color: #2e6b30;
+    -fx-text-fill: white;
+}
+
+.mensaje {
+    -fx-padding: 8;
+    -fx-min-height: 34;
+}
+
+.exito {
+    -fx-background-color: #e3f1e0;
+    -fx-text-fill: #1e4620;
+}
+
+.error {
+    -fx-text-fill: #8a1f1f;
+}
+
+.mensaje.error {
+    -fx-background-color: #fbeeee;
+}
